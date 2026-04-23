@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Aliza 💖</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: black;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  margin-top: 40vh;
+}
+
+#text {
+  font-size: 20px;
+  margin: 20px;
+  min-height: 60px;
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  background: #ff4081;
+  color: white;
+  border-radius: 30px;
+  font-size: 16px;
+}
+
+.fade {
+  animation: fade 0.5s;
+}
+
+@keyframes fade {
+  from {opacity:0;}
+  to {opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h2>For Aliza 💕</h2>
+  <div id="text">Aliza... click this 👇</div>
+  <button onclick="next()">Click Me</button>
+</div>
+
+<script>
+
+const lines = [
+"Aliza, you're honestly so beautiful 💖",
+"Your smile is my favorite thing, Aliza 😊",
+"Aliza, you make everything feel better ❤️",
+"I swear Aliza, you're one of a kind ✨",
+"Aliza, I can't explain how special you are 😍",
+"Bas ek baat... Aliza 👀"
+];
+
+let i = 0;
+
+function next() {
+  let text = document.getElementById("text");
+
+  if (i < lines.length) {
+    text.innerHTML = lines[i];
+    text.classList.add("fade");
+    i++;
+  } else {
+    window.location.href = "final.html";
+  }
+}
+
+</script>
+
+</body>
+</html>

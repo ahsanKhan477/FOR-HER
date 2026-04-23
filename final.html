@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Only For Aliza ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  background: radial-gradient(circle, #000, #111);
+  overflow: hidden;
+  font-family: Arial;
+  color: white;
+  text-align: center;
+}
+
+h1 {
+  position: absolute;
+  width: 100%;
+  top: 35%;
+  font-size: 28px;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px pink; }
+  to { text-shadow: 0 0 25px red; }
+}
+
+#msg {
+  position: absolute;
+  width: 100%;
+  top: 50%;
+  font-size: 20px;
+  opacity: 0;
+  animation: showText 3s forwards 2s;
+}
+
+#msg2 {
+  position: absolute;
+  width: 100%;
+  top: 60%;
+  font-size: 18px;
+  opacity: 0;
+  animation: showText 3s forwards 5s;
+}
+
+@keyframes showText {
+  to { opacity: 1; }
+}
+
+/* hearts */
+.heart {
+  position: absolute;
+  color: pink;
+  font-size: 20px;
+  animation: float 5s linear infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(100vh); opacity:1;}
+  100% { transform: translateY(-10vh); opacity:0;}
+}
+</style>
+</head>
+
+<body>
+
+<h1>Aliza... You Are Truly Special 💖</h1>
+<div id="msg">I just want you to know... you mean a lot to me ❤️</div>
+<div id="msg2">Aur sach mein Aliza... you're unforgettable ✨</div>
+
+<script>
+
+// floating hearts
+setInterval(() => {
+  let heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "❤";
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (15 + Math.random()*25) + "px";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 5000);
+}, 300);
+
+</script>
+
+</body>
+</html>
